@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<link href="style.css" rel="stylesheet" type="text/css">
+		<title>Some things about me</title>
+		<meta name="author" content="Sophie Bakker">
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<script src="hidedisplay.js"></script>
+		
+		<script>
+			function CreateCat() {
+			document.cookie = "animal=cat";
+			}
+
+			function CreateDog() {
+			document.cookie = "animal=dog";
+			}
+
+			function SeeAllCookies() {
+			alert(document.cookie);
+			}
+
+			function GetCookie(nom) {
+				nom = nom + "=";
+				var liste = document.cookie.split(';');
+				for (var i = 0; i < liste.length; i++) {
+					var c = liste[i];
+					while (c.charAt(0) == ' ') c = c.substring(1, c.length);
+					if (c.indexOf(nom) == 0) return c.substring(nom.length, c.length);
+			}
+			return null;
+			}
+
+			function SeeAnimal() {
+			alert(GetCookie("animal"));
+		}
+		</script>
+	</head>
+		
+	<body bgcolor=#FF9090>
+	
+	<h1 align=center> Some things about me</h1>
+	<script src="menu.js"></script>
+	<p><u>Here are some of my favourite things to do:</u></p>
+	<ul>
+			<li>Reading news</li>
+			<li>Traveling</li>
+			<li>Discover new gastronomy</li>
+			<li>Dancing (a lot!)</li>
+	</ul>
+	
+	<p><u>People around me</u></p>
+	<iframe title="" aria-label="Table" id="datawrapper-chart-8U6Ec" src="https://datawrapper.dwcdn.net/8U6Ec/4/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="169" data-external="1"></iframe><script type="text/javascript">(function(){function e(){window.addEventListener(`message`,function(e){if(e.data[`datawrapper-height`]!==void 0){var t=document.querySelectorAll(`iframe`);for(var n in e.data[`datawrapper-height`])for(var r=0,i;i=t[r];r++)if(i.contentWindow===e.source){var a=e.data[`datawrapper-height`][n]+`px`;i.style.height=a}}})}e()})();</script>
+	
+	<p><u>I had the chance to do an Erasmus student exchange in...</u></p>
+	<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d53242.85442286212!2d9.148049021521206!3d45.46511567652212!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4786c1493f1275e7%3A0x3cffcd13c6740e8d!2sMilan%2C%20Italie!5e0!3m2!1sfr!2sfr!4v1792758129970!5m2!1sfr!2sfr" width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+	It allowed me to discover a <b>new culture</b>, open to <b>new people</b> and make <b>amazing friends</b>!!
+	
+	<p><u>Some of my favourite dishes</u></p>
+	<div id="d1">
+	<img src="carbonara.jpg" width="157" alt="Pasta carbonara">
+	<img src="tomates.jpg" width="150" alt="Tomatoes">
+	<img src="risotto.jpg" width="150" alt="Risotto">
+	<img src="pizza.jpg" width="182" alt="Pizza">
+	<img src="lasagne.jpg" width="300" alt="Lasagna">
+	<img src="bonbons.jpg" width="200" alt="Candies">
+	</div> 
+	<INPUT type=button id="b1" value="Hide" onclick="Change_d1()"></INPUT> 
+	
+	<form name="qcm_food">
+    <p><b>Questions:</b> Do you prefer pasta or rice??</p>
+    <input type="radio" name="choix"> Pasta
+    <input type="radio" name="choix"> Rice
+    <input type="button" value="Check" onclick="DisplayFood()">
+	</form>
+
+	<div id="div1">
+    <p>Pasta</p>
+    <img src="carbonara.jpg" width="250" alt="Pasta">
+	</div>
+
+	<div id="div2">
+    <p>Rice</p>
+    <img src="risotto.jpg" width="250" alt="Rice">
+	</div>
+	
+	<p>Do you prefer cats or dogs?</p>
+	<button onclick="CreateCat()">Cat</button>
+	<button onclick="CreateDog()">Dog</button>
+	<button onclick="SeeAllCookies()">document.cookie</button>
+	<button onclick="SeeAnimal()">See animal</button>
+	
+	<script src="footer.js"></script>
+	
+	</body>
+</html>

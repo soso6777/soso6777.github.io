@@ -1,0 +1,78 @@
+html, body { 
+    margin: 0; 
+    padding: 0; 
+} 
+body { 
+    background-color: pink;  
+    font-family: Verdana, sans-serif;  
+    font-size: 100%; 
+} 
+h1 { 
+    font-size: 200%;  
+    color: pink;  
+    text-align: center; 
+    background-color: white;
+} 
+h2 { 
+    font-size: 150%;  
+    color: white;  
+    padding-left: 15px; 
+} 
+p,ul,li,td { 
+    color: black;  
+    text-align: justify; 
+} 
+a:link { 
+    color: green; 
+    text-decoration: underline; 
+} 
+a:visited { 
+    color: gray; 
+} 
+a:hover { 
+    color: pink; 
+    text-decoration: none; 
+} 
+a:active, a:focus { 
+    color: red; 
+} 
+
+nav {
+    display: flex;
+    justify-content: space-around;
+    background-color: #DB7093;
+    padding: 0.5em;
+}
+
+nav a, nav a:link, nav a:visited {
+    text-decoration: none;
+    color: white;
+    padding: 0.5em 1em;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+
+nav a:hover {
+    background-color: #777;
+    color: white;
+}
+
+@media only screen and (max-width: 600px) {
+    nav {
+        flex-direction: column;
+        align-items: center;
+    }
+    nav a {
+        margin: 0.5em 0;
+    }
+}
+footer {
+    background-color:#DB7093;
+    color: white;
+    text-align: center;
+    padding: 1em;
+    margin-top: 2em;
+}
+#div1, #div2 {
+    display: none;
+}

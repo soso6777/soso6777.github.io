@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<link href="style.css" rel="stylesheet" type="text/css">
+		<title>Contact</title>
+		<meta name="author" content="Sophie Bakker">
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		
+		<script>
+		function GetCookie(nom) {
+			nom = nom + "=";
+			var liste = document.cookie.split(';');
+			for (var i = 0; i < liste.length; i++) {
+				var c = liste[i];
+				while (c.charAt(0) == ' ') c = c.substring(1, c.length);
+				if (c.indexOf(nom) == 0) return c.substring(nom.length, c.length);
+			}
+			return null;
+		}
+
+		function ShowAnimalCookie() {
+			let choice = GetCookie("animal");
+			let zone = document.getElementById("animal_cookie");
+			if (choice == "cat") {
+			zone.innerHTML = '<p>You prefer cats!</p><img src="cat.jpg" width="250" alt="Cat">';
+			} else if (choice == "dog") {
+			zone.innerHTML = '<p>You prefer dogs!</p><img src="dog.jpg" width="250" alt="Dog">';
+			}
+		}
+		</script>
+	</head>
+	
+	<body bgcolor="#FF9090">
+	<h1 align="center">Contact</h1>
+	<script src="menu.js"></script>
+
+	<p>If you want to get in touch with me:</p>
+	<ul>
+		<li>Email: <a href="mailto:bakker.sophie007@gmail.com">bakker.sophie007@gmail.com</a></li>
+		<li>University: Panthéon-Assas University, Paris</li>
+	</ul>
+	
+	<script src="footer.js"></script>
+	
+	</body>
+</html>
